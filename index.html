@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestionnet Abogados - Dra. Soledad Gonzalez</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1e3a8a", // Deep Navy Blue
+                        accent: "#c5a059", // Gold/Bronze
+                        "background-light": "#fdfbf7", // Very subtle off-white cream
+                        "background-dark": "#111827", // Dark Gray/Black for dark mode
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1f2937",
+                        "text-light": "#333333",
+                        "text-dark": "#e5e7eb",
+                    },
+                    fontFamily: {
+                        display: ["'Playfair Display'", "serif"],
+                        body: ["'Lato'", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.5rem",
+                        'xl': '1rem',
+                        '2xl': '1.5rem',
+                    },
+                },
+            },
+        };
+    </script>
+<style>html {
+            scroll-behavior: smooth;
+        }.text-gradient-gold {
+            background: linear-gradient(to right, #c5a059, #e6c888, #c5a059);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-body bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark transition-colors duration-300">
+<nav class="fixed w-full z-50 bg-surface-light/90 dark:bg-surface-dark/90 backdrop-blur-md shadow-sm border-b border-gray-100 dark:border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0 flex items-center gap-3">
+<span class="material-icons-outlined text-primary text-4xl">gavel</span>
+<div class="flex flex-col">
+<span class="font-display font-bold text-xl text-primary tracking-wider">GESTIONNET</span>
+<span class="text-xs tracking-[0.2em] text-gray-500 dark:text-gray-400 uppercase">Abogados</span>
+</div>
+</div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white transition-colors" href="#inicio">Inicio</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white transition-colors" href="#servicios">Áreas de Práctica</a>
+<a class="text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-white transition-colors" href="#sobre-mi">Sobre Mí</a>
+<a class="bg-primary hover:bg-blue-900 text-white px-5 py-2.5 rounded-full transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5" href="#contacto">
+                        Contactar
+                    </a>
+<button class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons-outlined">brightness_4</span>
+</button>
+</div>
+<div class="md:hidden flex items-center">
+<button class="mr-4 p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 text-gray-600 dark:text-gray-300" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons-outlined">brightness_4</span>
+</button>
+<button class="text-gray-600 dark:text-gray-300 hover:text-primary">
+<span class="material-icons-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden" id="inicio">
+<div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-blue-50 dark:bg-blue-900/10 rounded-l-[5rem]"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8 order-2 lg:order-1">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100 dark:bg-blue-900/40 text-primary text-sm font-semibold tracking-wide">
+<span class="w-2 h-2 rounded-full bg-accent animate-pulse"></span>
+                        Dra. Soledad Gonzalez
+                    </div>
+<h1 class="font-display text-5xl lg:text-6xl font-bold leading-tight text-gray-900 dark:text-white">
+                        Abogada que <span class="text-primary italic">resuelve</span>,<br/>
+                        no que complica.
+                    </h1>
+<p class="text-xl text-gray-600 dark:text-gray-300 max-w-lg leading-relaxed">
+                        No necesitas una abogada que solo hable difícil. Necesitas a alguien que te escuche y te defienda con claridad y firmeza.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="inline-flex justify-center items-center px-8 py-4 bg-primary text-white font-bold rounded-lg shadow-lg hover:bg-blue-900 transition-all transform hover:-translate-y-1" href="#contacto">
+                            Consulta tu Caso
+                            <span class="material-icons-outlined ml-2">arrow_forward</span>
+</a>
+</div>
+<div class="flex items-center gap-6 pt-6 border-t border-gray-200 dark:border-gray-700">
+<div>
+<p class="font-display text-3xl font-bold text-accent">15+</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Años de Experiencia</p>
+</div>
+<div class="w-px h-10 bg-gray-300 dark:bg-gray-700"></div>
+<div>
+<p class="font-display text-3xl font-bold text-accent">100%</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Compromiso</p>
+</div>
+</div>
+</div>
+<div class="relative order-1 lg:order-2 flex justify-center lg:justify-end">
+<div class="relative w-full max-w-md lg:max-w-lg">
+<div class="absolute inset-0 border-2 border-accent transform translate-x-4 translate-y-4 rounded-2xl dark:opacity-50"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/5] bg-gray-200">
+<img alt="Dra. Soledad Gonzalez - Abogada Profesional" class="w-full h-full object-cover object-center transform hover:scale-105 transition-duration-700 ease-in-out transition-transform" src="abogada.png"/>
+<div class="absolute bottom-6 left-6 right-6 bg-white/95 dark:bg-surface-dark/95 backdrop-blur-sm p-4 rounded-xl shadow-lg border-l-4 border-primary">
+<p class="text-sm font-medium italic text-gray-700 dark:text-gray-300">
+                                    "Hago reclamos, hago demandas y destrabo problemas que otros no resuelven."
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white dark:bg-surface-dark" id="servicios">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">Áreas de Especialización</h2>
+<div class="h-1 w-20 bg-accent mx-auto rounded-full mb-6"></div>
+<p class="text-gray-600 dark:text-gray-300 text-lg">Soluciones legales integrales enfocadas en proteger tus derechos y los de tu familia.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group bg-background-light dark:bg-gray-800 p-8 rounded-2xl shadow-sm hover:shadow-xl border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-icons-outlined text-primary text-3xl group-hover:text-white transition-colors">family_restroom</span>
+</div>
+<h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-3">Derecho de Familia</h3>
+<p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                        Asesoramiento en divorcios, alimentos, régimen de comunicación y cuidado personal. Protegemos el bienestar familiar.
+                    </p>
+<a class="inline-flex items-center text-primary font-semibold group-hover:text-accent transition-colors" href="#">
+                        Saber más <span class="material-icons-outlined text-sm ml-1">arrow_forward_ios</span>
+</a>
+</div>
+<div class="group bg-background-light dark:bg-gray-800 p-8 rounded-2xl shadow-sm hover:shadow-xl border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-icons-outlined text-primary text-3xl group-hover:text-white transition-colors">health_and_safety</span>
+</div>
+<h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-3">Amparos de Salud</h3>
+<p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                        Reclamos contra obras sociales y prepagas. Cobertura de tratamientos, medicamentos y prestaciones de discapacidad.
+                    </p>
+<a class="inline-flex items-center text-primary font-semibold group-hover:text-accent transition-colors" href="#">
+                        Saber más <span class="material-icons-outlined text-sm ml-1">arrow_forward_ios</span>
+</a>
+</div>
+<div class="group bg-background-light dark:bg-gray-800 p-8 rounded-2xl shadow-sm hover:shadow-xl border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:-translate-y-2">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-icons-outlined text-primary text-3xl group-hover:text-white transition-colors">flight_takeoff</span>
+</div>
+<h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-3">Reclamos Aéreos</h3>
+<p class="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
+                        Indemnizaciones por vuelos cancelados, demorados o pérdida de equipaje. Hacemos valer tus derechos como pasajero.
+                    </p>
+<a class="inline-flex items-center text-primary font-semibold group-hover:text-accent transition-colors" href="#">
+                        Saber más <span class="material-icons-outlined text-sm ml-1">arrow_forward_ios</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-background-light dark:bg-background-dark relative" id="sobre-mi">
+<div class="absolute bottom-0 right-0 w-full h-1/2 bg-blue-50/50 dark:bg-blue-900/5 -z-10 rounded-tl-[50%] rounded-tr-[50%] opacity-60"></div>
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col items-center text-center space-y-10">
+<div class="space-y-4">
+<div class="inline-block relative">
+<h2 class="font-display text-4xl md:text-5xl font-bold text-gray-900 dark:text-white">Sobre Mí</h2>
+<div class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 h-1.5 w-24 bg-accent rounded-full"></div>
+</div>
+<p class="pt-4 font-display text-2xl font-medium text-primary dark:text-blue-300 max-w-2xl mx-auto leading-tight">
+                        Más que una abogada, una aliada en tus momentos difíciles.
+                    </p>
+</div>
+<div class="space-y-6 text-lg text-gray-600 dark:text-gray-300 leading-relaxed max-w-3xl mx-auto">
+<p>
+                        Entiendo que detrás de cada expediente hay una historia de vida, una familia o una necesidad urgente de salud. Mi enfoque no es solo legal, es profundamente humano. Me dedico a escuchar, comprender y luego actuar con toda la fuerza de la ley.
+                    </p>
+<p>
+                        Con más de 15 años de trayectoria, he aprendido que la claridad y la honestidad son tan importantes como la estrategia jurídica. No prometo resultados mágicos, pero sí un compromiso inquebrantable con tu causa. Como <span class="font-bold text-primary dark:text-white">Socia Fundadora</span> de Gestionnet, lidero cada caso con la misma pasión que el primer día.
+                    </p>
+</div>
+<div class="pt-8 w-full">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+<div class="flex flex-col items-center p-6 bg-white dark:bg-surface-dark rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 hover:border-accent/30 transition-colors">
+<div class="p-4 bg-primary/5 dark:bg-primary/20 rounded-full mb-4 text-accent">
+<span class="material-icons-outlined text-3xl">handshake</span>
+</div>
+<h4 class="font-bold text-xl text-gray-900 dark:text-white mb-2">Trato Humano</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400 text-center">Empatía y contención genuina en cada paso del proceso legal.</p>
+</div>
+<div class="flex flex-col items-center p-6 bg-white dark:bg-surface-dark rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700 hover:border-accent/30 transition-colors">
+<div class="p-4 bg-primary/5 dark:bg-primary/20 rounded-full mb-4 text-accent">
+<span class="material-icons-outlined text-3xl">history_edu</span>
+</div>
+<h4 class="font-bold text-xl text-gray-900 dark:text-white mb-2">Experiencia Real</h4>
+<p class="text-sm text-gray-500 dark:text-gray-400 text-center">Trayectoria comprobable resolviendo casos de alta complejidad.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-primary text-white relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-10">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternUnits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"></path>
+</pattern>
+</defs>
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+</svg>
+</div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-display text-3xl md:text-4xl font-bold mb-6">No hago magia,<br/>hago justicia.</h2>
+<p class="text-blue-100 text-lg mb-8 leading-relaxed">
+                        Entiendo que detrás de cada caso hay una persona esperando una solución. Mi compromiso es brindarte un servicio transparente, directo y eficiente.
+                    </p>
+<ul class="space-y-4">
+<li class="flex items-start gap-4">
+<span class="bg-accent/20 p-2 rounded-lg text-accent">
+<span class="material-icons-outlined">verified</span>
+</span>
+<div>
+<h4 class="font-bold text-lg">Profesionalismo</h4>
+<p class="text-blue-200 text-sm">Experiencia sólida y actualización constante.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="bg-accent/20 p-2 rounded-lg text-accent">
+<span class="material-icons-outlined">psychology</span>
+</span>
+<div>
+<h4 class="font-bold text-lg">Atención Personalizada</h4>
+<p class="text-blue-200 text-sm">Trato directo, sin intermediarios que complican la comunicación.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="bg-accent/20 p-2 rounded-lg text-accent">
+<span class="material-icons-outlined">gavel</span>
+</span>
+<div>
+<h4 class="font-bold text-lg">Resultados Exitosos</h4>
+<p class="text-blue-200 text-sm">Estrategias legales diseñadas para ganar.</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="relative">
+<div class="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Client Avatar" class="w-16 h-16 rounded-full object-cover border-2 border-accent" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHdXETPlwGCWLHBjw1f6leeBm-KG4vZo7MfIqCncTX3Zi20aC499zAJP0bdL331vSfzxL5xY8KmhxWgCo3o1IVlrnLJ7f9UIgs3_IgK7eohmIYP0P8STiOen2Cose9Xbvf78RQb4C_-LDS8BDvIncfdEN-9eEYk6cO5t7T0V_Xvwcu0qZRM1cOWeCHC3q8s-FhL6n2EfqmupoacmVLwgI-vJxeE5nscw3LHcwNk4_txpuJ3cU5ARqetoOMbic5aOKopfTwxLBqQH8G"/>
+<div>
+<p class="font-bold text-lg">María Fernanda L.</p>
+<div class="flex text-accent text-sm">
+<span class="material-icons-outlined text-base">star</span>
+<span class="material-icons-outlined text-base">star</span>
+<span class="material-icons-outlined text-base">star</span>
+<span class="material-icons-outlined text-base">star</span>
+<span class="material-icons-outlined text-base">star</span>
+</div>
+</div>
+</div>
+<p class="text-blue-50 italic text-lg">
+                            "La Dra. Gonzalez logró destrabar mi amparo de salud en tiempo récord. Lo que otros abogados me decían que era imposible, ella lo resolvió con una claridad impresionante. Totalmente recomendada."
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-background-light dark:bg-background-dark" id="contacto">
+<div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-white dark:bg-surface-dark rounded-3xl shadow-2xl overflow-hidden border border-gray-100 dark:border-gray-700">
+<div class="p-8 md:p-12">
+<div class="text-center mb-10">
+<h2 class="font-display text-3xl font-bold text-gray-900 dark:text-white mb-4">¿Sentís que tu caso no está siendo escuchado?</h2>
+<p class="text-gray-600 dark:text-gray-300">Mandame un mensaje. Vamos a hablarlo de forma clara, sin vueltas.</p>
+</div>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1" for="name">Nombre Completo</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 dark:bg-gray-800 focus:border-primary focus:ring-primary dark:text-white shadow-sm" id="name" placeholder="Tu nombre" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1" for="email">Email</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 dark:bg-gray-800 focus:border-primary focus:ring-primary dark:text-white shadow-sm" id="email" placeholder="tu@email.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1" for="service">Tipo de Consulta</label>
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 dark:bg-gray-800 focus:border-primary focus:ring-primary dark:text-white shadow-sm" id="service">
+<option>Derecho de Familia</option>
+<option>Amparo de Salud</option>
+<option>Reclamo Aéreo</option>
+<option>Otro</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1" for="message">Mensaje</label>
+<textarea class="w-full rounded-lg border-gray-300 dark:border-gray-600 dark:bg-gray-800 focus:border-primary focus:ring-primary dark:text-white shadow-sm" id="message" placeholder="Breve descripción de tu caso..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary hover:bg-blue-900 text-white font-bold py-4 px-6 rounded-lg transition-colors shadow-lg flex justify-center items-center gap-2" type="submit">
+                            Enviar Consulta
+                            <span class="material-icons-outlined">send</span>
+</button>
+</form>
+<div class="mt-8 pt-8 border-t border-gray-100 dark:border-gray-700 flex flex-col md:flex-row justify-center items-center gap-6 text-gray-500 dark:text-gray-400">
+<div class="flex items-center gap-2">
+<span class="material-icons-outlined text-primary">email</span>
+                            info@gestionnetabogados.com
+                        </div>
+<div class="hidden md:block w-1 h-1 bg-gray-300 rounded-full"></div>
+<div class="flex items-center gap-2">
+<span class="material-icons-outlined text-primary">location_on</span>
+                            Buenos Aires, Argentina
+                        </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-icons-outlined text-primary text-3xl">gavel</span>
+<div class="flex flex-col">
+<span class="font-display font-bold text-lg text-primary tracking-wider">GESTIONNET</span>
+</div>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-4">
+                        Dra. Soledad Gonzalez.<br/>
+                        Abogacía moderna, resolutiva y humana.
+                    </p>
+<div class="flex space-x-4">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><i class="material-icons-outlined">facebook</i></a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#">
+<svg class="h-6 w-6" fill="currentColor" height="24" viewBox="0 0 24 24" width="24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+</div>
+</div>
+<div class="col-span-1">
+<h3 class="font-bold text-gray-900 dark:text-white mb-4">Servicios</h3>
+<ul class="space-y-2 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Derecho de Familia</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Amparos de Salud</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Reclamos Aéreos</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contratos</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h3 class="font-bold text-gray-900 dark:text-white mb-4">Estudio</h3>
+<ul class="space-y-2 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Sobre Mí</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Testimonios</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog Legal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Contacto</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h3 class="font-bold text-gray-900 dark:text-white mb-4">Legal</h3>
+<ul class="space-y-2 text-sm text-gray-500 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Política de Privacidad</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Términos de Uso</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-gray-100 dark:border-gray-800 pt-8 text-center">
+<p class="text-sm text-gray-400 dark:text-gray-500">
+                    © 2026 Gestionnet Abogados. Todos los derechos reservados.</p>
+</div>
+</div>
+</footer>
+<a aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 flex items-center justify-center group" href="https://wa.me/">
+<svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path>
+</svg>
+</a>
+
+</body></html>
